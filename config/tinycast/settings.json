@@ -7,7 +7,7 @@
     "escapeKeyBehavior": "navigateBackOrClose",
     "autoSwitchInputSource": "com.apple.keylayout.ABC",
     "supportReminders": true,
-    "language": "ja"
+    "language": "en"
   },
   "appearance": {
     "theme": "system",
