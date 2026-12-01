@@ -47,6 +47,7 @@ link config/hunk/config.toml       "$HOME/.config/hunk/config.toml"
 link config/mise/config.toml       "$HOME/.config/mise/config.toml"
 link config/npm/npmrc              "$HOME/.config/npm/npmrc"
 link config/zed/settings.json      "$HOME/.config/zed/settings.json"
+link config/tinycast/settings.json "$HOME/.config/tinycast/settings.json"
 link config/zsh-history-sync/sync.sh "$HOME/.config/zsh-history-sync/sync.sh"
 
 # ~/.zprofileと~/.npmrcは外部ツール（Docker Desktop等）が追記するため、symlinkにせず実体ファイルのまま置く。
