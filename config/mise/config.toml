@@ -5,6 +5,7 @@ idiomatic_version_file_enable_tools = []
 node = "24"
 "npm:@github/copilot" = "latest"
 "npm:agent-browser" = "latest"
+"npm:typescript-language-server" = "latest"
 pnpm = "latest"
 python = "3.12.2"
 rust = "latest"
