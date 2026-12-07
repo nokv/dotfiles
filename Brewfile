@@ -89,8 +89,6 @@ brew "sesh"
 brew "sevenzip"
 # Fast, configurable, shell plugin manager
 brew "sheldon"
-# Cross-shell prompt for astronauts
-brew "starship"
 # Terminal multiplexer
 brew "tmux"
 # Extremely fast Python package installer and resolver, written in Rust
@@ -108,22 +106,26 @@ cask "1password-cli"
 # Application uninstaller
 cask "appcleaner"
 # OpenAI's official ChatGPT desktop app
-cask "chatgpt"
+cask "chatgpt", pin: true
 # Anthropic's official Claude AI desktop app
-cask "claude"
+cask "claude", pin: true
 # Screen capturing tool
-cask "cleanshot"
+cask "cleanshot", pin: true
 # Free app that makes your Internet safer
 cask "cloudflare-warp"
 # AI-powered translator
 cask "deepl"
 # App to build and share containerised applications and microservices
-cask "docker-desktop"
+cask "docker-desktop", pin: true
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
+# Japanese coding typeface combining Hack and GenJyuu Gothic
 cask "font-hackgen"
+# Japanese Hack variant with Nerd Fonts icons
 cask "font-hackgen-nerd"
+# Icon-only font providing Nerd Fonts symbols for terminal fallback
 cask "font-symbols-only-nerd-font"
-# GIT client
+# Git client
 cask "fork"
 # Set of tools to manage resources and applications hosted on Google Cloud
 cask "gcloud-cli"
@@ -132,7 +134,7 @@ cask "ghostty"
 # Cross-platform Git credential storage for multiple hosting providers
 cask "git-credential-manager"
 # Web browser
-cask "google-chrome@canary"
+cask "google-chrome@canary", pin: true
 # Client for the Google Drive storage service
 cask "google-drive"
 # Terminal emulator as alternative to Apple's Terminal app
@@ -144,7 +146,7 @@ cask "meetingbar"
 # Tool to control external monitor brightness & volume
 cask "monitorcontrol"
 # App to write, plan, collaborate, and get organised
-cask "notion"
+cask "notion", pin: true
 # Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian"
 # Finder Toolbar app to open the current directory in Terminal or Editor
@@ -160,14 +162,16 @@ cask "retrace"
 # Plugin for AWS CLI to start and end sessions that connect to managed instances
 cask "session-manager-plugin"
 # Music streaming service
-cask "spotify"
+cask "spotify", pin: true
 # Menu bar customization tool
 cask "swiftbar"
+# Minimal GUI for AI code agents
+cask "t3-code"
 # Native GUI tool for relational databases
 cask "tableplus"
 # Application launcher and productivity tool
 cask "tinycast"
 # Open-source code editor
-cask "visual-studio-code"
+cask "visual-studio-code", pin: true
 # Multiplayer code editor
-cask "zed"
+cask "zed", pin: true
