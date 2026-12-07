@@ -15,12 +15,7 @@
     "iconStyle": "system",
     "interfaceSize": "standard",
     "compactMode": true,
-    "compactBarCommands": [
-      "command:clipboard-history",
-      "command:search-emoji",
-      "command:search-files",
-      "command:search-quicklinks"
-    ],
+    "compactBarCommands": [],
     "followCursorAcrossDisplays": true,
     "dragToReposition": false
   },
