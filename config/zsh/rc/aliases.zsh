@@ -1,4 +1,4 @@
-alias mac_version="sw_vers && uname -r && uname -m && sysctl -a machdep.cpu"
+alias mac_version='sw_vers && uname -r && uname -m && sysctl -a machdep.cpu && echo "Memory: $(( $(sysctl -n hw.memsize) / 1073741824 )) GB"'
 alias cd:dev="cd ~/Desktop/develop"
 alias cd:code="cd ~/Documents/vscode"
 alias ll='eza -l -a --git --classify -h'
