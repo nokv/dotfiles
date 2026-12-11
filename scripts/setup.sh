@@ -24,6 +24,14 @@ if [ ! -d "$TPM_DIR" ]; then
   git clone https://github.com/tmux-plugins/tpm "$TPM_DIR"
 fi
 
+# Notion を別プロファイルで多重起動するためのアプレット
+NOTION_WORK_APP="/Applications/Notion Work.app"
+if [ ! -d "$NOTION_WORK_APP" ]; then
+  echo "Creating Notion Work.app..."
+  osacompile -o "$NOTION_WORK_APP" \
+    -e 'do shell script "open -n -a Notion --args --user-data-dir=$HOME/Library/Application\\ Support/Notion-Work"'
+fi
+
 # GPG の pinentry を pinentry-mac にする
 mkdir -p ~/.gnupg
 chmod 700 ~/.gnupg
