@@ -13,7 +13,7 @@ if ! command -v brew >/dev/null 2>&1; then
 fi
 
 brew update
-brew bundle --file "$DOTFILES/Brewfile"
+brew bundle --verbose --file "$DOTFILES/Brewfile"
 
 mkdir -p ~/Desktop/screenshot ~/Desktop/develop
 
