@@ -1,4 +1,3 @@
-tap "1password/tap", trusted: true
 tap "abue-ammar/tinycast", trusted: true
 tap "microsoft/git", trusted: true
 # Static checker for GitHub Actions workflow files
