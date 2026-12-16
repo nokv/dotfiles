@@ -101,7 +101,7 @@
   "buffer_font_size": 15,
   "theme": {
     "mode": "dark",
-    "light": "One Light",
+    "light": "Catppuccin Frappé",
     "dark": "Catppuccin Frappé"
   },
   "format_on_save": "on",
