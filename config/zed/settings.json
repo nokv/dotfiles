@@ -10,6 +10,14 @@
   "$schema": "zed://schemas/settings",
   "proxy": "",
   "cli_default_open_behavior": "new_window",
+  "auto_install_extensions": {
+    "catppuccin": true,
+    "html": true,
+    "oxc": true,
+    "ruby": true,
+    "toml": true,
+    "tsgo": true
+  },
   "buffer_font_family": ".ZedMono",
   "git": {
     "blame": {
