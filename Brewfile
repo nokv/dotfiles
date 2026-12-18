@@ -1,4 +1,3 @@
-tap "abue-ammar/tinycast", trusted: true
 tap "microsoft/git", trusted: true
 # Static checker for GitHub Actions workflow files
 brew "actionlint"
@@ -10,8 +9,16 @@ brew "autoconf"
 brew "awscli"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
+# Container runtimes on MacOS (and Linux) with minimal setup
+brew "colima"
 # GNU File, Shell, and Text utilities
 brew "coreutils"
+# Pack, ship and run any application as a lightweight container
+brew "docker"
+# Docker CLI plugin for extended build capabilities with BuildKit
+brew "docker-buildx"
+# Isolated development environments using Docker
+brew "docker-compose"
 # Modern, maintained replacement for ls
 brew "eza"
 # Like neofetch, but much faster because written mostly in C
@@ -65,6 +72,8 @@ brew "mkcert"
 # Deep clean and optimize your Mac
 brew "mole"
 # Open source relational database management system
+brew "mysql-client@8.0"
+# Open source relational database management system
 brew "mysql@8.0"
 # Development kit for the Java programming language
 brew "openjdk"
@@ -108,14 +117,10 @@ cask "appcleaner"
 cask "chatgpt", pin: true
 # Anthropic's official Claude AI desktop app
 cask "claude", pin: true
-# Screen capturing tool
-cask "cleanshot", pin: true
 # Free app that makes your Internet safer
 cask "cloudflare-warp"
 # AI-powered translator
 cask "deepl"
-# App to build and share containerised applications and microservices
-cask "docker-desktop", pin: true
 # Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
 # Japanese coding typeface combining Hack and GenJyuu Gothic
@@ -160,6 +165,8 @@ cask "rectangle"
 cask "retrace"
 # Plugin for AWS CLI to start and end sessions that connect to managed instances
 cask "session-manager-plugin"
+# Native screenshots, recording, annotation, and editing from the menu bar
+cask "snapzy"
 # Music streaming service
 cask "spotify", pin: true
 # Menu bar customization tool
