@@ -413,6 +413,8 @@
 	<false/>
 	<key>FlashTabBarInFullscreen</key>
 	<false/>
+	<key>FocusFollowsMouse</key>
+	<false/>
 	<key>FocusReportingEnabled</key>
 	<true/>
 	<key>HTMLTabTitles</key>
@@ -866,6 +868,8 @@
 			<key>Option Key Sends</key>
 			<integer>0</integer>
 			<key>Prompt Before Closing 2</key>
+			<false/>
+			<key>Restrict Alternate Mouse Scroll to Vertical</key>
 			<false/>
 			<key>Right Option Key Sends</key>
 			<integer>0</integer>
