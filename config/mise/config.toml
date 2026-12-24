@@ -2,7 +2,7 @@
 idiomatic_version_file_enable_tools = []
 
 [tools]
-node = "24"
+node = "26"
 "npm:@github/copilot" = "latest"
 "npm:agent-browser" = "latest"
 "npm:typescript-language-server" = "latest"
