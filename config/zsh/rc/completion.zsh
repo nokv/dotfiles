@@ -2,7 +2,6 @@
 # HOMEBREW_PREFIX は profile.zsh の brew shellenv で設定済み
 if [[ -n "$HOMEBREW_PREFIX" ]]; then
   FPATH="$HOMEBREW_PREFIX/share/zsh/site-functions:${FPATH}"
-  FPATH="$HOMEBREW_PREFIX/share/zsh-completions:${FPATH}"
 fi
 
 # compinit はここで明示的に1回だけ実行する
